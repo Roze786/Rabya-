@@ -1,2 +1,3 @@
-# Rabya-
-Aspiring developer building projects, learning new tech, and sharing my journey.
+the-Rabya-khatoon/README.md
+🌼Hey there, I'm so glad you're here!
+
