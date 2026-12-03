@@ -142,4 +142,4 @@ Screenshort / Demos
 
 Show what the dashboard looks like.
 
-Example: https://github.com/Roze786/Rabya-/blob/main/Screenshot%202026-12-02%20230516.png
+Example: ![Dashboard Preview].(https://github.com/Roze786/Rabya-/blob/main/Screenshot%202026-12-02%20230516.png)
