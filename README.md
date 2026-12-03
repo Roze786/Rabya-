@@ -138,16 +138,8 @@ Successfully developed an Excel-based sales analysis and interactive dashboard p
 - Data Visualization
 - Business Performance Evaluation
 
----
+Screenshort / Demos
 
-## 👩‍💻 Author
+Show what the dashboard looks like.
 
-**Rabya**
-
-Aspiring Data Analyst | Excel | SQL | Power BI | Python
-
-Interested in transforming raw data into meaningful business insights.
-
----
-
-⭐ If you find this project useful, feel free to explore the repository.
+Example: Screenshot 2026-12-02 230516.png
